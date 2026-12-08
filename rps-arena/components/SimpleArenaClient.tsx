@@ -14,6 +14,7 @@ import {
   Pencil,
   RefreshCw,
   RotateCcw,
+  Swords,
   Volume2,
   VolumeX,
   XCircle,
@@ -25,13 +26,6 @@ import MoveVisual, { MOVE_META } from '@/components/MoveVisual';
 import type { Move, RoundOutcome } from '@/lib/types';
 
 type Phase = 'idle' | 'thinking' | 'countdown' | 'reveal';
-
-interface RoundHistoryItem {
-  round: number;
-  playerMove: Move;
-  aiMove: Move;
-  outcome: RoundOutcome;
-}
 
 const PLAYER_AVATARS = [
   { id: 'boy', label: 'Boy', src: '/images/player_boy_avatar_1796729335119.jpg' },
@@ -56,7 +50,7 @@ export default function SimpleArenaClient() {
   const [draws, setDraws] = useState(0);
   const [streak, setStreak] = useState(0);
   const [playerScore, setPlayerScore] = useState<number | null>(null);
-  const [history, setHistory] = useState<RoundHistoryItem[]>([]);
+  const [roundTick, setRoundTick] = useState(0);
 
   const [shaking, setShaking] = useState(false);
 
@@ -89,15 +83,7 @@ export default function SimpleArenaClient() {
       prevPlayerMovesRef.current = [...prevPlayerMovesRef.current, data.playerMove].slice(-20);
       prevAiMovesRef.current = [...prevAiMovesRef.current, data.aiMove].slice(-20);
 
-      setHistory((prev) => [
-        {
-          round: prev.length + 1,
-          playerMove: data.playerMove,
-          aiMove: data.aiMove,
-          outcome: data.outcome,
-        },
-        ...prev.slice(0, 9),
-      ]);
+      setRoundTick((t) => t + 1);
 
       if (data.outcome === 'win') {
         setWins((w) => w + 1);
@@ -223,12 +209,10 @@ export default function SimpleArenaClient() {
     setLosses(0);
     setDraws(0);
     setStreak(0);
-    setHistory([]);
+    setRoundTick(0);
     prevPlayerMovesRef.current = [];
     prevAiMovesRef.current = [];
   };
-
-  const totalRounds = wins + losses + draws;
 
   if (!hasStarted) {
     return (
@@ -270,17 +254,18 @@ export default function SimpleArenaClient() {
         >
           {/* Battle Header Strip */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-sky-100 pb-3 sm:gap-3 sm:pb-4">
-            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2.5">
-              <span className="rounded-full bg-gradient-to-r from-blue-600 via-sky-500 to-cyan-500 px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-wider text-white shadow-xs sm:px-3 sm:text-xs">
-                Battle Stage
-              </span>
-              <span className="rounded-full border border-amber-300/80 bg-amber-100 px-2 py-0.5 font-mono-tabular text-[11px] font-bold text-amber-800 sm:px-2.5 sm:text-xs">
-                {totalRounds} <span className="hidden sm:inline">{totalRounds === 1 ? 'round' : 'rounds'} played</span>
-                <span className="sm:hidden">Rnds</span>
-              </span>
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+              <div className="flex items-center gap-2">
+                <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-slate-900 text-amber-300 shadow-xs sm:h-8 sm:w-8">
+                  <Swords className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
+                </span>
+                <h1 className="font-display text-sm font-black tracking-tight text-slate-900 sm:text-lg">
+                  Battle Stage
+                </h1>
+              </div>
               {playerScore !== null && (
-                <span className="rounded-full border border-emerald-300/80 bg-emerald-100 px-2 py-0.5 font-mono-tabular text-[11px] font-bold text-emerald-800 sm:px-2.5 sm:text-xs">
-                  Score {playerScore}
+                <span className="rounded-lg border border-emerald-200 bg-emerald-50 px-2.5 py-1 font-mono-tabular text-[11px] font-bold text-emerald-700 sm:text-xs">
+                  Score: {playerScore}
                 </span>
               )}
             </div>
@@ -337,7 +322,7 @@ export default function SimpleArenaClient() {
 
               {aiMove && phase === 'reveal' ? (
                 <motion.div
-                  key={`ai-${aiMove}-${history.length}`}
+                  key={`ai-${aiMove}-${roundTick}`}
                   initial={reducedMotion ? false : { scale: 0.9, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
                   transition={{ duration: 0.16 }}
@@ -499,7 +484,7 @@ export default function SimpleArenaClient() {
 
               {selectedMove ? (
                 <motion.div
-                  key={`p-${selectedMove}-${history.length}`}
+                  key={`p-${selectedMove}-${roundTick}`}
                   initial={reducedMotion ? false : { scale: 0.9, opacity: 0 }}
                   animate={{ scale: 1, opacity: 1 }}
                   transition={{ duration: 0.16 }}
@@ -602,27 +587,6 @@ export default function SimpleArenaClient() {
               );
             })}
           </div>
-
-          {/* Recent Rounds */}
-          {history.length > 0 && (
-            <div className="mt-4 flex flex-wrap items-center gap-1.5 border-t border-sky-100 pt-3 sm:mt-6 sm:gap-2 sm:pt-4">
-              <span className="text-[11px] font-bold text-slate-500 sm:text-xs">Recent:</span>
-              {history.slice(0, 6).map((h) => (
-                <span
-                  key={h.round}
-                  className={`rounded-full border px-2.5 py-0.5 font-mono-tabular text-[11px] font-semibold sm:px-3 sm:py-1 sm:text-xs ${
-                    h.outcome === 'win'
-                      ? 'border-emerald-200 bg-emerald-50 text-emerald-700'
-                      : h.outcome === 'lose'
-                      ? 'border-rose-200 bg-rose-50 text-rose-700'
-                      : 'border-sky-200 bg-sky-50 text-sky-700'
-                  }`}
-                >
-                  {MOVE_META[h.playerMove].label} vs {MOVE_META[h.aiMove].label}
-                </span>
-              ))}
-            </div>
-          )}
         </section>
 
         {/* Session Stats Cards (Wins, Losses, Draws, Streak) with Studio Photos */}
