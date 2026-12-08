@@ -32,11 +32,20 @@ const PLAYER_AVATARS = [
   { id: 'girl', label: 'Girl', src: '/images/light_player_avatar_1796671590887.jpg' },
 ] as const;
 
+const PLAYER_NAME_STORAGE_KEY = 'rps_arena_player_name';
+const GUEST_NAME_STORAGE_KEY = 'rps_arena_guest_name';
+
+function generateGuestName(): string {
+  const num = Math.floor(1000 + Math.random() * 9000);
+  return `Guest_${num}`;
+}
+
 export default function SimpleArenaClient() {
   const { sfxEnabled, setSfxEnabled, reducedMotion } = useApp();
 
   const [hasStarted, setHasStarted] = useState(false);
-  const [playerName, setPlayerName] = useState('Player 1');
+  const [playerName, setPlayerName] = useState('');
+  const [guestFallback, setGuestFallback] = useState('Guest');
   const [avatarIdx, setAvatarIdx] = useState(0);
   const [phase, setPhase] = useState<Phase>('idle');
   const [countdownNum, setCountdownNum] = useState<3 | 2 | 1 | null>(null);
@@ -61,6 +70,36 @@ export default function SimpleArenaClient() {
   const clearTimers = useCallback(() => {
     timersRef.current.forEach((t) => clearTimeout(t));
     timersRef.current = [];
+  }, []);
+
+  useEffect(() => {
+    let active = true;
+    void Promise.resolve().then(() => {
+      if (!active) return;
+      let guest = '';
+      let initialName = '';
+      try {
+        const storedGuest = window.localStorage.getItem(GUEST_NAME_STORAGE_KEY);
+        if (storedGuest && storedGuest.trim()) {
+          guest = storedGuest.trim();
+        } else {
+          guest = generateGuestName();
+          window.localStorage.setItem(GUEST_NAME_STORAGE_KEY, guest);
+        }
+
+        const saved = window.localStorage.getItem(PLAYER_NAME_STORAGE_KEY);
+        initialName = saved && saved.trim() ? saved.trim() : guest;
+        window.localStorage.setItem(PLAYER_NAME_STORAGE_KEY, initialName);
+      } catch {
+        guest = generateGuestName();
+        initialName = guest;
+      }
+      setGuestFallback(guest);
+      setPlayerName(initialName);
+    });
+    return () => {
+      active = false;
+    };
   }, []);
 
   useEffect(() => {
@@ -133,7 +172,7 @@ export default function SimpleArenaClient() {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
-            playerName: playerName.trim() || 'Player 1',
+            playerName: playerName.trim() || guestFallback,
             move,
             difficulty: 'medium',
             previousMoves: prevPlayerMovesRef.current,
@@ -181,7 +220,7 @@ export default function SimpleArenaClient() {
         setPhase('idle');
       }
     },
-    [applyReveal, phase, playerName, reducedMotion]
+    [applyReveal, guestFallback, phase, playerName, reducedMotion]
   );
 
   useEffect(() => {
@@ -478,7 +517,7 @@ export default function SimpleArenaClient() {
                   />
                 </button>
                 <span className="max-w-[78px] truncate text-[10px] font-extrabold tracking-wide text-blue-900 sm:max-w-[150px] sm:text-xs">
-                  {(playerName.trim() || 'Player 1').toUpperCase()}
+                  {(playerName.trim() || guestFallback).toUpperCase()}
                 </span>
               </div>
 
@@ -543,7 +582,27 @@ export default function SimpleArenaClient() {
                     suppressHydrationWarning
                     maxLength={24}
                     value={playerName}
-                    onChange={(e) => setPlayerName(e.target.value)}
+                    onChange={(e) => {
+                      const nextName = e.target.value;
+                      setPlayerName(nextName);
+                      try {
+                        if (nextName.trim()) {
+                          window.localStorage.setItem(PLAYER_NAME_STORAGE_KEY, nextName.trim());
+                        }
+                      } catch {
+                        // Ignore storage quota/privacy errors
+                      }
+                    }}
+                    onBlur={() => {
+                      if (!playerName.trim()) {
+                        setPlayerName(guestFallback);
+                        try {
+                          window.localStorage.setItem(PLAYER_NAME_STORAGE_KEY, guestFallback);
+                        } catch {
+                          // Ignore storage errors
+                        }
+                      }
+                    }}
                     placeholder="Your name"
                     className="w-full bg-transparent pr-4 text-center text-[11px] font-bold text-slate-800 placeholder:text-slate-400 focus:outline-none sm:pr-5 sm:text-xs"
                   />
@@ -597,7 +656,7 @@ export default function SimpleArenaClient() {
                 Your Match Scoreboard
               </h2>
               <p className="mt-0.5 text-xs font-semibold text-white/95 sm:text-sm [text-shadow:0_1px_2px_rgba(12,74,110,0.3)]">
-                Live stats for {playerName.trim() || 'Player 1'}
+                Live stats for {playerName.trim() || guestFallback}
               </p>
             </div>
             <Link
