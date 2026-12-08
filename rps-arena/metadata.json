@@ -1,0 +1,6 @@
+{
+  "name": "RPS ARENA",
+  "description": "Competitive Rock Paper Scissors gaming platform with real-time WebSocket multiplayer, adaptive AI opponents, ranked leaderboards, and progression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

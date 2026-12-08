@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F8FAFC;
+    --bg-card: #FFFFFF;
+    --accent-primary: #2563EB;
+    --text-main: #0F172A;
+    --text-muted: #475569;
+  }
+
+  html {
+    background-color: #38BDF8;
+    color: #0F172A;
+    color-scheme: light;
+  }
+
+  body {
+    background-color: #38BDF8;
+    color: #0F172A;
+    font-family: var(--font-body), system-ui, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display), system-ui, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono), monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes arena-shake {
+  0%, 100% { transform: translate3d(0, 0, 0); }
+  20% { transform: translate3d(-5px, 1px, 0); }
+  40% { transform: translate3d(5px, -1px, 0); }
+  60% { transform: translate3d(-3px, 1px, 0); }
+  80% { transform: translate3d(3px, -1px, 0); }
+}
+
+.animate-arena-shake {
+  animation: arena-shake 0.32s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-arena-shake,
+  .animate-vinyl-spin,
+  .animate-eq-bar,
+  .animate-cover-float {
+    animation: none !important;
+  }
+}
+
+@keyframes vinyl-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-vinyl-spin {
+  animation: vinyl-spin 5s linear infinite;
+}
+
+.vinyl-paused {
+  animation-play-state: paused;
+}
+
+@keyframes eq-bounce {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+.animate-eq-bar {
+  transform-origin: bottom;
+  animation: eq-bounce 0.75s ease-in-out infinite;
+}
+
+@keyframes cover-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-cover-float {
+  animation: cover-float 3.2s ease-in-out infinite;
+}

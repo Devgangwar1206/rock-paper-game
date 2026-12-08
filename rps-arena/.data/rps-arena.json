@@ -1,0 +1,1208 @@
+{
+  "users": [
+    {
+      "id": "usr_seed_1",
+      "username": "KaelenVex",
+      "email": "kaelenvex@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Grandmaster Division",
+      "createdAt": "2026-10-23T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 200,
+        "wins": 148,
+        "losses": 38,
+        "draws": 14,
+        "currentStreak": 9,
+        "bestStreak": 16,
+        "bestSurvivalStreak": 18,
+        "rating": 2285,
+        "xp": 14800,
+        "level": 12,
+        "rank": "Grandmaster"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_tactician",
+          "unlockedAt": "2026-12-05T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_2",
+      "username": "NoraCipher",
+      "email": "noracipher@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Grandmaster Division",
+      "createdAt": "2026-10-24T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 185,
+        "wins": 132,
+        "losses": 41,
+        "draws": 12,
+        "currentStreak": 4,
+        "bestStreak": 14,
+        "bestSurvivalStreak": 15,
+        "rating": 2190,
+        "xp": 12900,
+        "level": 11,
+        "rank": "Grandmaster"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_tactician",
+          "unlockedAt": "2026-12-05T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_3",
+      "username": "SorenApex",
+      "email": "sorenapex@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Grandmaster Division",
+      "createdAt": "2026-10-25T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 173,
+        "wins": 118,
+        "losses": 46,
+        "draws": 9,
+        "currentStreak": 6,
+        "bestStreak": 12,
+        "bestSurvivalStreak": 14,
+        "rating": 2115,
+        "xp": 11400,
+        "level": 10,
+        "rank": "Grandmaster"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_tactician",
+          "unlockedAt": "2026-12-05T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_4",
+      "username": "ValkyrieZero",
+      "email": "valkyriezero@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Diamond Division",
+      "createdAt": "2026-10-26T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 160,
+        "wins": 105,
+        "losses": 44,
+        "draws": 11,
+        "currentStreak": 3,
+        "bestStreak": 11,
+        "bestSurvivalStreak": 12,
+        "rating": 2040,
+        "xp": 10200,
+        "level": 10,
+        "rank": "Diamond"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_tactician",
+          "unlockedAt": "2026-12-05T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_5",
+      "username": "DravenPulse",
+      "email": "dravenpulse@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Diamond Division",
+      "createdAt": "2026-10-27T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 160,
+        "wins": 96,
+        "losses": 49,
+        "draws": 15,
+        "currentStreak": 2,
+        "bestStreak": 10,
+        "bestSurvivalStreak": 11,
+        "rating": 1960,
+        "xp": 9400,
+        "level": 9,
+        "rank": "Diamond"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_6",
+      "username": "LyraKestrel",
+      "email": "lyrakestrel@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Diamond Division",
+      "createdAt": "2026-10-28T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 147,
+        "wins": 89,
+        "losses": 50,
+        "draws": 8,
+        "currentStreak": 5,
+        "bestStreak": 9,
+        "bestSurvivalStreak": 13,
+        "rating": 1895,
+        "xp": 8700,
+        "level": 9,
+        "rank": "Diamond"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_7",
+      "username": "TarekVolt",
+      "email": "tarekvolt@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Diamond Division",
+      "createdAt": "2026-10-29T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 133,
+        "wins": 78,
+        "losses": 45,
+        "draws": 10,
+        "currentStreak": 1,
+        "bestStreak": 8,
+        "bestSurvivalStreak": 9,
+        "rating": 1825,
+        "xp": 7600,
+        "level": 8,
+        "rank": "Diamond"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_8",
+      "username": "MinaFlux",
+      "email": "minaflux@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Platinum Division",
+      "createdAt": "2026-10-30T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 124,
+        "wins": 71,
+        "losses": 44,
+        "draws": 9,
+        "currentStreak": 4,
+        "bestStreak": 8,
+        "bestSurvivalStreak": 10,
+        "rating": 1760,
+        "xp": 6900,
+        "level": 8,
+        "rank": "Platinum"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_survivor",
+          "unlockedAt": "2026-12-02T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-04T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_9",
+      "username": "OrionSlate",
+      "email": "orionslate@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Platinum Division",
+      "createdAt": "2026-10-31T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 113,
+        "wins": 64,
+        "losses": 42,
+        "draws": 7,
+        "currentStreak": 0,
+        "bestStreak": 7,
+        "bestSurvivalStreak": 8,
+        "rating": 1695,
+        "xp": 6100,
+        "level": 8,
+        "rank": "Platinum"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_10",
+      "username": "CyrusMorrow",
+      "email": "cyrusmorrow@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Platinum Division",
+      "createdAt": "2026-11-01T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 112,
+        "wins": 59,
+        "losses": 41,
+        "draws": 12,
+        "currentStreak": 2,
+        "bestStreak": 7,
+        "bestSurvivalStreak": 9,
+        "rating": 1630,
+        "xp": 5600,
+        "level": 7,
+        "rank": "Platinum"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_demo_player",
+      "username": "NovaStriker",
+      "email": "player@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Precision tactical player climbing toward Diamond tier.",
+      "createdAt": "2026-11-19T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 43,
+        "wins": 27,
+        "losses": 12,
+        "draws": 4,
+        "currentStreak": 3,
+        "bestStreak": 6,
+        "bestSurvivalStreak": 8,
+        "rating": 1587,
+        "xp": 3885,
+        "level": 6,
+        "rank": "Platinum"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-20T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-28T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_perfect_player",
+          "unlockedAt": "2026-12-03T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_11",
+      "username": "ElenaStrike",
+      "email": "elenastrike@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Platinum Division",
+      "createdAt": "2026-11-02T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 97,
+        "wins": 52,
+        "losses": 39,
+        "draws": 6,
+        "currentStreak": 3,
+        "bestStreak": 6,
+        "bestSurvivalStreak": 7,
+        "rating": 1570,
+        "xp": 4900,
+        "level": 7,
+        "rank": "Platinum"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_champion",
+          "unlockedAt": "2026-11-30T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_12",
+      "username": "ZaneVector",
+      "email": "zanevector@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Gold Division",
+      "createdAt": "2026-11-03T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 89,
+        "wins": 44,
+        "losses": 37,
+        "draws": 8,
+        "currentStreak": 1,
+        "bestStreak": 6,
+        "bestSurvivalStreak": 7,
+        "rating": 1495,
+        "xp": 4100,
+        "level": 6,
+        "rank": "Gold"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_13",
+      "username": "AriaRift",
+      "email": "ariarift@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Gold Division",
+      "createdAt": "2026-11-04T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 78,
+        "wins": 38,
+        "losses": 35,
+        "draws": 5,
+        "currentStreak": 2,
+        "bestStreak": 5,
+        "bestSurvivalStreak": 6,
+        "rating": 1420,
+        "xp": 3500,
+        "level": 6,
+        "rank": "Gold"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_14",
+      "username": "DevonKage",
+      "email": "devonkage@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Gold Division",
+      "createdAt": "2026-11-05T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 67,
+        "wins": 31,
+        "losses": 30,
+        "draws": 6,
+        "currentStreak": 0,
+        "bestStreak": 5,
+        "bestSurvivalStreak": 5,
+        "rating": 1350,
+        "xp": 2900,
+        "level": 5,
+        "rank": "Gold"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        },
+        {
+          "achievementId": "ach_unstoppable",
+          "unlockedAt": "2026-11-23T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_15",
+      "username": "TaliaByte",
+      "email": "taliabyte@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Silver Division",
+      "createdAt": "2026-11-06T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 57,
+        "wins": 25,
+        "losses": 28,
+        "draws": 4,
+        "currentStreak": 1,
+        "bestStreak": 4,
+        "bestSurvivalStreak": 5,
+        "rating": 1265,
+        "xp": 2300,
+        "level": 5,
+        "rank": "Silver"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_seed_16",
+      "username": "MarcusNeon",
+      "email": "marcusneon@rpsarena.gg",
+      "passwordHash": "9178d562d4f7ab956d537be18af4ec2e:e61241330c185481e38e33d60e8dcb1b6b42eed65f0364a40ed8a4056ca38e6f497928eb7a79ca7f37ffd05128e0dc655ba1620ed096865e1e2e76ab48794009",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Competitive strategist · Silver Division",
+      "createdAt": "2026-11-07T18:56:37.437Z",
+      "stats": {
+        "totalMatches": 48,
+        "wins": 19,
+        "losses": 24,
+        "draws": 5,
+        "currentStreak": 2,
+        "bestStreak": 4,
+        "bestSurvivalStreak": 4,
+        "rating": 1185,
+        "xp": 1800,
+        "level": 4,
+        "rank": "Silver"
+      },
+      "achievements": [
+        {
+          "achievementId": "ach_first_victory",
+          "unlockedAt": "2026-11-17T18:56:37.437Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_d528be4a-e8e",
+      "username": "Aarav",
+      "email": "aarav@rpsarena.local",
+      "passwordHash": "18b8f5499a29cce7da6295af53d3cd85:0163ef9871ff3a1d61a50a2fb07e22b40a6efea6fac9f83658beb86dd6decf5b38c9b6542832d718d86c76c372babb68a378b45c06c89a8dc1ba69a3a19d592b",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Arena Player",
+      "createdAt": "2026-12-07T19:10:38.592Z",
+      "stats": {
+        "totalMatches": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "currentStreak": 0,
+        "bestStreak": 0,
+        "bestSurvivalStreak": 0,
+        "rating": 995,
+        "xp": 5,
+        "level": 1,
+        "rank": "Bronze"
+      },
+      "achievements": []
+    },
+    {
+      "id": "usr_5374f9f0-440",
+      "username": "Player 1",
+      "email": "player1@rpsarena.local",
+      "passwordHash": "6a29e780194450f83c5fb0b2293c78ff:99428bbd3965b8ac1dd62ced0c628e2550172bac2056be9f0bdbd12d5dd86bd8f97586bda6d9f32037ed309d6f675b528e926d1d74632245ec85f7d76a5c5921",
+      "avatar": "/images/avatar_challenger_1796669328398.jpg",
+      "bio": "Arena Player",
+      "createdAt": "2026-12-07T19:17:29.130Z",
+      "stats": {
+        "totalMatches": 1,
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "currentStreak": 0,
+        "bestStreak": 0,
+        "bestSurvivalStreak": 0,
+        "rating": 995,
+        "xp": 5,
+        "level": 1,
+        "rank": "Bronze"
+      },
+      "achievements": []
+    }
+  ],
+  "matches": [
+    {
+      "id": "mat_66c533f9-aea",
+      "userId": "usr_demo_player",
+      "mode": "quick",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 0,
+      "opponentScore": 0,
+      "outcome": "draw",
+      "xpEarned": 45,
+      "ratingDelta": 2,
+      "perfectWin": false,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "playerMove": "rock",
+          "opponentMove": "rock",
+          "outcome": "draw"
+        }
+      ],
+      "createdAt": "2026-12-07T18:56:39.578Z"
+    },
+    {
+      "id": "mat_seed_1",
+      "userId": "usr_demo_player",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 2,
+      "opponentScore": 0,
+      "outcome": "win",
+      "xpEarned": 160,
+      "ratingDelta": 24,
+      "perfectWin": true,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "playerMove": "rock",
+          "opponentMove": "scissors",
+          "outcome": "win"
+        },
+        {
+          "roundNumber": 2,
+          "playerMove": "paper",
+          "opponentMove": "rock",
+          "outcome": "win"
+        }
+      ],
+      "createdAt": "2026-12-07T18:21:37.437Z"
+    },
+    {
+      "id": "mat_seed_2",
+      "userId": "usr_demo_player",
+      "mode": "survival",
+      "difficulty": "medium",
+      "opponentName": "Survival Gauntlet",
+      "playerScore": 8,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 220,
+      "ratingDelta": 19,
+      "perfectWin": false,
+      "survivalStreak": 8,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "playerMove": "scissors",
+          "opponentMove": "paper",
+          "outcome": "win"
+        },
+        {
+          "roundNumber": 2,
+          "playerMove": "rock",
+          "opponentMove": "scissors",
+          "outcome": "win"
+        }
+      ],
+      "createdAt": "2026-12-07T14:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_3",
+      "userId": "usr_demo_player",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 2,
+      "outcome": "win",
+      "xpEarned": 210,
+      "ratingDelta": 28,
+      "perfectWin": false,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "playerMove": "paper",
+          "opponentMove": "rock",
+          "outcome": "win"
+        },
+        {
+          "roundNumber": 2,
+          "playerMove": "rock",
+          "opponentMove": "paper",
+          "outcome": "lose"
+        },
+        {
+          "roundNumber": 3,
+          "playerMove": "scissors",
+          "opponentMove": "paper",
+          "outcome": "win"
+        }
+      ],
+      "createdAt": "2026-12-06T16:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_4",
+      "userId": "usr_demo_player",
+      "mode": "quick",
+      "difficulty": "medium",
+      "opponentName": "Medium AI Tactician",
+      "playerScore": 0,
+      "opponentScore": 1,
+      "outcome": "lose",
+      "xpEarned": 35,
+      "ratingDelta": -14,
+      "perfectWin": false,
+      "rounds": [
+        {
+          "roundNumber": 1,
+          "playerMove": "rock",
+          "opponentMove": "paper",
+          "outcome": "lose"
+        }
+      ],
+      "createdAt": "2026-12-05T14:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_0_a",
+      "userId": "usr_seed_1",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T17:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_0_b",
+      "userId": "usr_seed_1",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-06T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_1_a",
+      "userId": "usr_seed_2",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T16:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_2_a",
+      "userId": "usr_seed_3",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T15:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_2_b",
+      "userId": "usr_seed_3",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-04T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_3_a",
+      "userId": "usr_seed_4",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T14:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_4_a",
+      "userId": "usr_seed_5",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T13:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_4_b",
+      "userId": "usr_seed_5",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-02T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_5_a",
+      "userId": "usr_seed_6",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T12:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_6_a",
+      "userId": "usr_seed_7",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T11:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_6_b",
+      "userId": "usr_seed_7",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-05T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_7_a",
+      "userId": "usr_seed_8",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T10:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_8_a",
+      "userId": "usr_seed_9",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T09:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_8_b",
+      "userId": "usr_seed_9",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-03T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_9_a",
+      "userId": "usr_seed_10",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T08:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_11_a",
+      "userId": "usr_seed_11",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T06:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_12_a",
+      "userId": "usr_seed_12",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T05:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_12_b",
+      "userId": "usr_seed_12",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-04T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_13_a",
+      "userId": "usr_seed_13",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T04:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_14_a",
+      "userId": "usr_seed_14",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T03:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_14_b",
+      "userId": "usr_seed_14",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-02T18:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_15_a",
+      "userId": "usr_seed_15",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T02:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_16_a",
+      "userId": "usr_seed_16",
+      "mode": "bo3",
+      "difficulty": "hard",
+      "opponentName": "Ranked Challenger",
+      "playerScore": 2,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 150,
+      "ratingDelta": 22,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-07T01:56:37.437Z"
+    },
+    {
+      "id": "mat_seed_u_16_b",
+      "userId": "usr_seed_16",
+      "mode": "bo5",
+      "difficulty": "hard",
+      "opponentName": "Hard AI Predictor",
+      "playerScore": 3,
+      "opponentScore": 1,
+      "outcome": "win",
+      "xpEarned": 190,
+      "ratingDelta": 25,
+      "perfectWin": false,
+      "rounds": [],
+      "createdAt": "2026-12-05T18:56:37.437Z"
+    }
+  ],
+  "passwordResets": []
+}
