@@ -103,6 +103,8 @@ export default function SimpleArenaClient() {
   }, []);
 
   useEffect(() => {
+    // Wake sleeping backend immediately when user lands on the cover screen
+    void fetch('/api/health', { cache: 'no-store' }).catch(() => {});
     return () => {
       clearTimers();
     };
