@@ -1,15 +1,26 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
-import { ChevronDown, Pause, Play, SkipForward } from 'lucide-react';
+import toast from 'react-hot-toast';
+import { ChevronDown, Pause, Play, SkipForward, Volume2 } from 'lucide-react';
 import { useApp } from '@/context/AppContext';
 import { MUSIC_TRACKS, soundEngine, type MusicTrack } from '@/lib/audio';
 
 export default function FloatingMusicPlayer() {
-  const { musicEnabled, setMusicEnabled, reducedMotion } = useApp();
-  const [musicTrack, setMusicTrack] = useState<MusicTrack>('lofi');
+  const { musicEnabled, setMusicEnabled, volume, setVolume, reducedMotion } = useApp();
+  const [musicTrack, setMusicTrack] = useState<MusicTrack>(MUSIC_TRACKS[0].id);
   const [minimized, setMinimized] = useState(true);
+
+  useEffect(() => {
+    soundEngine.setOnTrackError((msg) => {
+      setMusicEnabled(false);
+      toast.error(msg);
+    });
+    return () => {
+      soundEngine.setOnTrackError(null);
+    };
+  }, [setMusicEnabled]);
 
   const currentTrack = MUSIC_TRACKS.find((t) => t.id === musicTrack) ?? MUSIC_TRACKS[0];
 
@@ -116,8 +127,8 @@ export default function FloatingMusicPlayer() {
           </div>
         </div>
 
-        {/* Track Info + Play/Pause & Next Controls */}
-        <div className="min-w-[148px] space-y-2">
+        {/* Track Info + Play/Pause & Next + Volume Controls */}
+        <div className="min-w-[160px] space-y-2">
           <div className="flex items-start justify-between gap-2">
             <div>
               <div className="flex items-center gap-1.5">
@@ -179,6 +190,24 @@ export default function FloatingMusicPlayer() {
               <SkipForward className="h-3.5 w-3.5 text-blue-600" />
               <span>Next</span>
             </button>
+          </div>
+
+          {/* Music Volume Slider */}
+          <div className="flex items-center gap-2 pt-0.5">
+            <Volume2 className="h-3.5 w-3.5 shrink-0 text-slate-500" />
+            <input
+              type="range"
+              min={0}
+              max={1}
+              step={0.05}
+              value={volume}
+              aria-label="Music volume"
+              onChange={(e) => setVolume(Number(e.target.value))}
+              className="h-1.5 w-full cursor-pointer accent-blue-600"
+            />
+            <span className="w-8 text-right font-mono-tabular text-[10px] font-bold text-slate-500">
+              {Math.round(volume * 100)}%
+            </span>
           </div>
         </div>
       </div>

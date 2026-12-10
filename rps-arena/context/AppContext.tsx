@@ -19,7 +19,7 @@ const AppContext = createContext<AppContextValue | null>(null);
 export function AppProvider({ children }: { children: React.ReactNode }) {
   const [sfxEnabled, setSfxEnabled] = useState<boolean>(true);
   const [musicEnabled, setMusicEnabled] = useState<boolean>(false);
-  const [volume, setVolume] = useState<number>(0.6);
+  const [volume, setVolume] = useState<number>(0.85);
   const [reducedMotion, setReducedMotion] = useState<boolean>(false);
 
   useEffect(() => {
