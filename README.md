@@ -59,9 +59,7 @@ Database (Local: H2 file DB  |  Production: Supabase PostgreSQL)
 
 ### Adaptive AI (`AiEngineService`)
 - **Easy:** Purely random move via `SecureRandom`.
-- **Medium (default):** Tracks frequencies across the player's last 15 moves (`68%` chance to counter the dominant move, `32%` random).
-- **Hard:** Uses 1-step Markov transitions weighted by win-stay / lose-shift psychology (`82%` chance to counter predicted move, otherwise falls back to frequency analysis).
-
+-
 ### Rating, XP & Ranks (`GameService`)
 - **Starting Rating:** `1000` (minimum floor `500`)
 - **Win:** `+10` (easy) / `+12` (medium) / `+15` (hard) rating, `+25` XP, increments streak
